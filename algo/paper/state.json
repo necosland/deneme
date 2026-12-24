@@ -68,7 +68,7 @@
   "btc_filter_ema_4h": {
    "baslangic": "2026-11-17 09:41",
    "son_mum": "2026-12-24 16:00",
-   "tepe": 1000.0,
+   "tepe": 1003.7627991160346,
    "baslangic_fiyat": {
     "BTCUSDT": 64468.46,
     "ETHUSDT": 1815.31,
@@ -198,7 +198,7 @@
   "cekirdek_v1": {
    "baslangic": "2026-11-21 12:17",
    "son_mum": "2026-12-24 16:00",
-   "tepe": 1000.0,
+   "tepe": 1004.5819848950099,
    "evren": "2026-11-15",
    "baslangic_fiyat": {
     "BTCUSDT": 58368.93,

@@ -1,13 +1,13 @@
 # Paper trading durumu
 
-Son guncelleme: 2027-01-01 04:17 UTC. Her sistem 1000 sahte USDT ile basladi. Gercek para yok.
+Son guncelleme: 2027-01-01 08:17 UTC. Her sistem 1000 sahte USDT ile basladi. Gercek para yok.
 
 | Sistem | Basladi | Paper | Golge (backtest) | Al-tut 6 coin | Al-tut BTC | Tepeden dusus | Olum siniri | Acik pozisyon |
 |---|---|---|---|---|---|---|---|---|
-| donchian_4h | 2026-11-17 | 975 | 976 | 807 | 764 | %-2.5 | %-28 | BTC ETH BNB |
-| btc_filter_ema_4h | 2026-11-17 | 981 | 979 | 807 | 764 | %-4.8 | %-73 | BTC ETH BNB SOL |
-| ema_btcf_1d | 2026-11-17 | 1000 | 1000 | 807 | 764 | %0.0 | %-67 | - |
-| cekirdek_v1 | 2026-11-21 | 1000 | 997 | 874 | 844 | %-2.4 | %-46 | ZEC:7% HYPE:6% NEAR:6% SOL:6% BNB:6% UNI:6% BCH:6% ETH:5% TRX:5% BTC:5% |
+| donchian_4h | 2026-11-17 | 976 | 976 | 811 | 767 | %-2.4 | %-28 | BTC ETH BNB |
+| btc_filter_ema_4h | 2026-11-17 | 983 | 980 | 811 | 767 | %-4.6 | %-73 | BTC ETH BNB SOL |
+| ema_btcf_1d | 2026-11-17 | 1000 | 1000 | 811 | 767 | %0.0 | %-67 | - |
+| cekirdek_v1 | 2026-11-21 | 1004 | 1000 | 879 | 847 | %-2.0 | %-46 | ZEC:7% HYPE:6% NEAR:6% SOL:6% BNB:6% UNI:6% BCH:6% ETH:5% TRX:5% BTC:5% |
 
 Sistemler:
 - **donchian_4h**: 100 mum zirvesi kirilinca al, 10 mum dibi kirilinca sat

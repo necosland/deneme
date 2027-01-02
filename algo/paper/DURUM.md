@@ -1,13 +1,13 @@
 # Paper trading durumu
 
-Son guncelleme: 2027-01-02 06:00 UTC. Her sistem 1000 sahte USDT ile basladi. Gercek para yok.
+Son guncelleme: 2027-01-02 08:17 UTC. Her sistem 1000 sahte USDT ile basladi. Gercek para yok.
 
 | Sistem | Basladi | Paper | Golge (backtest) | Al-tut 6 coin | Al-tut BTC | Tepeden dusus | Olum siniri | Acik pozisyon |
 |---|---|---|---|---|---|---|---|---|
-| donchian_4h | 2026-11-17 | 955 | 959 | 774 | 727 | %-4.5 | %-28 | - |
-| btc_filter_ema_4h | 2026-11-17 | 954 | 955 | 774 | 727 | %-7.5 | %-73 | BTC ETH |
-| ema_btcf_1d | 2026-11-17 | 1000 | 1000 | 774 | 727 | %0.0 | %-67 | - |
-| cekirdek_v1 | 2026-11-21 | 975 | 982 | 839 | 803 | %-4.8 | %-46 | ZEC:6% HYPE:6% NEAR:6% UNI:6% TRX:5% ETH:5% BTC:5% |
+| donchian_4h | 2026-11-17 | 955 | 959 | 771 | 727 | %-4.5 | %-28 | - |
+| btc_filter_ema_4h | 2026-11-17 | 953 | 951 | 771 | 727 | %-7.5 | %-73 | - |
+| ema_btcf_1d | 2026-11-17 | 1000 | 1000 | 771 | 727 | %0.0 | %-67 | - |
+| cekirdek_v1 | 2026-11-21 | 972 | 970 | 836 | 803 | %-5.1 | %-46 | - |
 
 Sistemler:
 - **donchian_4h**: 100 mum zirvesi kirilinca al, 10 mum dibi kirilinca sat
